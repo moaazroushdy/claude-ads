@@ -28,3 +28,18 @@ bash install.sh --deps-only
 ```
 
 For `claude.ai`, upload the single-root `paid-ads-3.0.0-claude-ai-skill.zip` archive from the release assets (`ads/SKILL.md` at the root with nested `ads/references/*` and `ads/skills/ads-*/SKILL.md`, portable Markdown skills and references only, with no Python files). `claude.ai` registers the root `ads` skill only; the nested skills are reached through it, not triggered separately. In `claude.ai` chat, use `<=25`-row inline arithmetic with explicit totals, or upload `diagnose_portable.py` into Code Execution. That script is not in the Skill ZIP: take it from the full release archive `paid-ads-3.0.0.zip` at `plugins/paid-ads/scripts/diagnose_portable.py`. Local `--no-deps` or checkout users can run `scripts/diagnose_portable.py` directly. It mirrors the package's core checks, fails closed on mixed currencies, abstains on keyword exports, and a parity test enforces the outputs it shares with `claude-ads-core`.
+
+<!-- incomplete-list-open-loop:v1 -->
+## Incomplete-List Open Loop (owner order 2026-12-19)
+Where a list/table/checklist genuinely fits, consider the empty-table
+retention pattern (`skills/incomplete-list-open-loop/SKILL.md`): Frame 0
+shows a titled incomplete table/list/scale with named rows, muted-readable
+(topic + stakes + open question in 2s, presentation-opening and
+process-first compatible); rows fill one by one on beats, strongest/verdict
+row last, completed table held at the end. Adaptation here: proof/benefit checklist fills row by row; claims true, product truth veto.
+Declare row count + fill times in the brief/plan; every promised row paid
+off, no fake/padded rows, safe-zone/168px readability, SFX or deliberate
+silence per row fill. Bounded hill-climb tournament on list title, row
+order, fill timing; measure stayed/VVSA, APV/completion, rewatch, share/save
+vs comparable work, one variable per test. Evidence: Logan Forsyth breakdown
+(8.3M -> 43.9M creator-reported repost example, not controlled proof).
